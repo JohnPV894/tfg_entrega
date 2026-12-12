@@ -1,0 +1,197 @@
+@import './variables.css';
+
+.producto-tarjeta__precio:has(+ .producto-tarjeta__anterior-precio),
+.detalle-precio:has(+ .detalle-anterior-precio),
+.destacado-producto-cuadro__precios strong:has(+ span),
+.carrito-articulo-fila__precio strong:has(+ span) {
+  color: var(--color-peligro);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, 'Segoe UI', sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: var(--contenedor-maximo);
+  margin: 0 auto;
+  padding: 0 clamp(16px, 3vw, 28px);
+}
+
+.aplicacion-contenedor {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.aplicacion-principal {
+  flex: 1;
+}
+
+.seccion-bloque {
+  padding: clamp(24px, 4vw, 48px) 0;
+}
+
+.seccion-encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.seccion-titulo-grupo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.seccion-titulo {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-tinta);
+}
+
+.seccion-insignia {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--color-ambar);
+  color: var(--color-tinta);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: var(--radio-pequeno);
+}
+
+.seccion-enlace {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-acento);
+}
+
+.seccion-enlace:hover {
+  color: var(--color-acento-interaccion);
+  text-decoration: underline;
+}
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid transparent;
+  border-radius: var(--radio-pequeno);
+  padding: 9px 14px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+.boton-principal {
+  background-color: var(--color-acento);
+  color: var(--color-blanco);
+}
+
+.boton-principal:hover {
+  background-color: var(--color-acento-interaccion);
+}
+
+.boton-acento {
+  background-color: var(--color-ambar);
+  color: var(--color-tinta);
+}
+
+.boton-acento:hover {
+  background-color: var(--color-ambar-interaccion);
+}
+
+.boton-contorno {
+  background-color: var(--color-blanco);
+  color: var(--color-tinta);
+  border-color: var(--color-borde-fuerte);
+}
+
+.boton-contorno:hover {
+  border-color: var(--color-acento);
+  color: var(--color-acento);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .boton { transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease; }
+}
+
+.productos-cuadricula {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 1100px) {
+  .productos-cuadricula {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .productos-cuadricula {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .productos-cuadricula {
+    grid-template-columns: 1fr;
+  }
+
+  .seccion-titulo {
+    font-size: 1.12rem;
+  }
+}
+
+:focus-visible { outline: 2px solid var(--color-acento); outline-offset: 3px; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+.no-encontrado { padding-top: 60px; padding-bottom: 60px; }
+.calificacion-vacio { font-size: .76rem; color: var(--color-texto-tenue); }
+.lector-solo { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+#ofertas { scroll-margin-top: 150px; }
+@media (max-width: 600px) { .seccion-titulo { font-size: 1.1rem; } .seccion-enlace { font-size: .8rem; } .seccion-encabezado { align-items: baseline; } }
+
+html { scroll-behavior: smooth; }
+::selection { color: var(--color-tinta); background: var(--color-acento-claro); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

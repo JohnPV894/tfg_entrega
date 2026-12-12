@@ -1,0 +1,201 @@
+.acceso-pagina {
+  padding: 16px 0 36px;
+}
+
+.acceso-contenedor {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-mediano);
+  overflow: hidden;
+}
+
+.acceso-informacion-panel {
+  border-right: 1px solid var(--color-borde);
+  padding: 48px clamp(24px, 5vw, 72px);
+}
+
+.acceso-beneficios {
+  display: grid;
+  gap: 36px;
+  max-width: 390px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.acceso-beneficios li {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+}
+
+.acceso-beneficios svg {
+  color: var(--color-acento);
+}
+
+.acceso-beneficios h2 {
+  margin: 0 0 8px;
+  color: var(--color-tinta);
+  font-size: 1.05rem;
+}
+
+.acceso-beneficios p {
+  margin: 0;
+  color: var(--color-texto-tenue);
+  font-size: 0.9rem;
+}
+
+.acceso-formulario-tarjeta {
+  padding: 26px 28px;
+}
+
+.acceso-pestanas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.acceso-pestana {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  border: 1px solid var(--color-borde);
+  background: var(--color-superficie-alterna);
+  padding: 8px 10px;
+  border-radius: var(--radio-pequeno);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--color-texto-tenue);
+  cursor: pointer;
+}
+
+.acceso-pestana.esta-activo {
+  background: var(--color-acento);
+  border-color: var(--color-acento);
+  color: var(--color-blanco);
+}
+
+.acceso-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.acceso-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.acceso-campo span {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-tinta);
+}
+
+.acceso-entrada-marco {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border: 1px solid var(--color-borde-fuerte);
+  border-radius: var(--radio-pequeno);
+  background: var(--color-blanco);
+}
+
+.acceso-entrada-marco:focus-within {
+  border-color: var(--color-acento);
+}
+
+.acceso-entrada-marco svg {
+  color: var(--color-texto-claro);
+}
+
+.acceso-entrada-marco input {
+  width: 100%;
+  min-height: 44px;
+  border: none;
+  outline: none;
+  padding: 8px 0;
+  font-size: 0.88rem;
+  background: transparent;
+}
+
+.acceso-opciones-fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.acceso-verificacion {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--color-texto-tenue);
+}
+
+.acceso-verificacion input {
+  accent-color: var(--color-acento);
+}
+
+.acceso-recuperar-boton {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 0.8rem;
+  color: var(--color-acento);
+  cursor: pointer;
+}
+
+.acceso-recuperar-boton:hover {
+  text-decoration: underline;
+}
+
+.acceso-enviar-boton {
+  margin-top: 4px;
+  min-height: 44px;
+  padding: 10px 14px;
+}
+
+@media (max-width: 840px) {
+  .acceso-contenedor {
+    grid-template-columns: 1fr;
+  }
+
+  .acceso-informacion-panel {
+    border-right: 0;
+    border-top: 1px solid var(--color-borde);
+  }
+
+  .acceso-beneficios {
+    gap: 16px;
+    margin: 0;
+  }
+
+  .acceso-formulario-tarjeta,
+  .acceso-informacion-panel {
+    padding: 20px;
+  }
+
+  .acceso-formulario-tarjeta {
+    grid-row: 1;
+  }
+}
+
+.acceso-logo {
+  display: block;
+  width: clamp(9rem, 24vw, 16rem);
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto clamp(1rem, 2.5vw, 1.65rem);
+}
+.acceso-informacion-panel { background: var(--color-superficie-alterna); }

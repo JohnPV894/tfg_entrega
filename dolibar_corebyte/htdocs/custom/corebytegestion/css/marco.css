@@ -1,0 +1,18 @@
+/* This stylesheet is injected only into the embedded workspace. */
+@import url('./identidad.css');
+
+#id-top { display: none; }
+body {
+	--colortextbackline: var(--cb-borde);
+	--colorbacklinepair: var(--cb-background);
+	--colorbacklineimpair: var(--cb-papel);
+	background: var(--cb-papel);
+}
+
+.titre { color: var(--cb-tinta); }
+.liste_titre { background: var(--cb-menta); color: var(--cb-tinta); }
+.button, .butAction { border-radius: 8px; }
+:where(a, button, input, select, textarea):focus-visible {
+	outline: 2px solid var(--cb-acento);
+	outline-offset: 2px;
+}

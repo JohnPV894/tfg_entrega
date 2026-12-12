@@ -1,0 +1,235 @@
+.producto-tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  min-width: 0;
+  padding: .8rem;
+  border: 1px solid var(--color-borde);
+  border-radius: .85rem;
+  background: var(--color-superficie);
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.producto-tarjeta:hover, .producto-tarjeta:focus-within {
+  border-color: var(--color-borde-acento);
+  box-shadow: 0 .3rem .9rem #08151e12;
+}
+
+.producto-tarjeta__multimedia { position: relative; }
+.producto-tarjeta__superior-barra {
+  position: absolute;
+  inset: .45rem .45rem auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .35rem;
+  pointer-events: none;
+}
+
+.producto-tarjeta__insignias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.insignia {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.insignia--descuento {
+  background: var(--color-ambar);
+  color: var(--color-tinta);
+}
+
+.insignia--etiqueta {
+  background: var(--color-superficie-alterna);
+  color: var(--color-acento-interaccion);
+}
+
+.producto-tarjeta__rapidos-iconos {
+  pointer-events: auto;
+  display: flex;
+  gap: 4px;
+}
+
+.tarjeta-icono-boton {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radio-pequeno);
+  border: 1px solid var(--color-borde);
+  background: var(--color-superficie-alterna);
+  color: var(--color-texto-tenue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.tarjeta-icono-boton:hover, .tarjeta-icono-boton[aria-pressed="true"] {
+  border-color: var(--color-acento);
+  color: var(--color-acento-interaccion);
+}
+
+.producto-tarjeta__imagen-cuadro {
+  height: clamp(10.5rem, 16vw, 13rem);
+  background: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: .65rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.65rem .7rem .65rem;
+}
+
+.producto-tarjeta__imagen-cuadro img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.producto-tarjeta__cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.producto-tarjeta__metadatos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 0.72rem;
+}
+
+.producto-tarjeta__marca {
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-acento-interaccion);
+}
+
+.producto-tarjeta__sku {
+  color: var(--color-texto-claro);
+}
+
+.producto-tarjeta__titulo {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  color: var(--color-tinta);
+}
+
+.producto-tarjeta__titulo:hover {
+  color: var(--color-acento-interaccion);
+  text-decoration: underline;
+}
+
+.producto-tarjeta__resumen {
+  margin: 0;
+  color: var(--color-texto-tenue);
+  font-size: .82rem;
+  line-height: 1.45;
+}
+
+.producto-tarjeta__destacados {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.producto-tarjeta__destacados li {
+  font-size: 0.7rem;
+  color: var(--color-texto-tenue);
+  background: var(--color-superficie-alterna);
+  border: 1px solid var(--color-borde);
+  padding: 2px 5px;
+  border-radius: 3px;
+}
+
+.producto-tarjeta__estado-fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.existencias-indicador {
+  font-size: 0.71rem;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.existencias-indicador--disponible {
+  background: var(--color-exito-fondo);
+  color: var(--color-exito);
+}
+
+.existencias-indicador--bajas {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.existencias-indicador--agotado {
+  background: var(--color-peligro-fondo);
+  color: var(--color-peligro);
+}
+
+.producto-tarjeta__pie {
+  border-top: 1px solid var(--color-borde);
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.producto-tarjeta__precios {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.producto-tarjeta__precio-linea {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.producto-tarjeta__precio {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-tinta);
+}
+
+.producto-tarjeta__anterior-precio {
+  font-size: 0.82rem;
+  color: var(--color-texto-claro);
+  text-decoration: line-through;
+}
+
+.producto-tarjeta__ahorro {
+  font-size: 0.71rem;
+  font-weight: 600;
+  color: #b45309;
+}
+
+.producto-tarjeta__accion {
+  width: 100%;
+}
+
+.producto-tarjeta__accion { min-height: 44px; }
+@media (pointer: coarse) { .tarjeta-icono-boton { width: 44px; height: 44px; } }
+@media (prefers-reduced-motion: reduce) { .producto-tarjeta { transition: none; } }

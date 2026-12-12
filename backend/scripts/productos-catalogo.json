@@ -1,0 +1,841 @@
+{
+  "CASE-COR-4000D-BK": {
+    "descripcion": "Semitorre negra con frontal ventilado para un montaje ATX o Micro-ATX. Comprueba la longitud de la gráfica si instalas un radiador frontal y la altura del disipador de aire.",
+    "especificaciones": [
+      "Formato: Semitorre ATX",
+      "Panel frontal: Perforado para flujo de aire",
+      "Longitud máxima de gráfica: 360 mm, verificar con radiador instalado",
+      "Altura máxima del disipador: 170 mm",
+      "Refrigeración líquida: No incluida",
+      "Color: Negro",
+      "Placas compatibles: Mini-ITX, Micro-ATX y ATX",
+      "Fuente compatible: ATX"
+    ]
+  },
+  "COOL-TR-AX120-RSE": {
+    "descripcion": "Disipador por aire de torre para refrigerar un procesador en una caja compatible. La altura de 148 mm permite comprobar la holgura antes del montaje. Utiliza el anclaje correspondiente al socket.",
+    "especificaciones": [
+      "Tipo: Disipador de torre por aire",
+      "Ventilador: 120 mm",
+      "Altura: 148 mm",
+      "Compatibilidad del catálogo: AM4, AM5 y LGA1700 con su anclaje"
+    ]
+  },
+  "CPU-AMD-R5-5600": {
+    "descripcion": "Procesador AM4 de seis núcleos para montar o actualizar un PC con DDR4. Esta presentación Box incluye un disipador Wraith Stealth y puede combinarse con una MSI B550M PRO-VDH WIFI con BIOS compatible.",
+    "especificaciones": [
+      "Socket: AM4",
+      "Arquitectura: Zen 3",
+      "Memoria compatible: DDR4",
+      "Gráfica integrada: No, requiere tarjeta gráfica",
+      "Núcleos e hilos: 6 / 12",
+      "Frecuencia máxima: 4,4 GHz",
+      "TDP nominal: 65 W",
+      "Disipador incluido: AMD Wraith Stealth"
+    ]
+  },
+  "CPU-AMD-R5-7600": {
+    "descripcion": "Procesador de seis núcleos para una plataforma AM5 con DDR5. Su gráfica integrada permite obtener imagen en una placa compatible y la presentación Box incluye disipador.",
+    "especificaciones": [
+      "Socket: AM5",
+      "Arquitectura: Zen 4",
+      "Núcleos e hilos: 6 / 12",
+      "Memoria compatible: DDR5",
+      "Gráfica integrada: AMD Radeon",
+      "Disipador incluido: AMD Wraith Stealth",
+      "Combinación del catálogo: MSI PRO B650M-P y DDR5-5200"
+    ]
+  },
+  "CPU-AMD-R5-9600X": {
+    "descripcion": "Procesador AM5 de seis núcleos para equipos con DDR5. En una placa B650, verifica la versión de BIOS para Ryzen 9000. Necesita un disipador AM5 adquirido por separado.",
+    "especificaciones": [
+      "Socket: AM5",
+      "Arquitectura: Zen 5",
+      "Núcleos e hilos: 6 / 12",
+      "Memoria compatible: DDR5",
+      "Gráfica integrada: AMD Radeon",
+      "Disipador: No incluido",
+      "Disipador compatible del catálogo: Thermalright Assassin X 120 Refined SE"
+    ]
+  },
+  "CPU-INT-I5-12400F": {
+    "descripcion": "Procesador Intel de 12.ª generación para montar un sobremesa LGA1700. Admite DDR4 o DDR5 según la placa elegida y necesita una tarjeta gráfica dedicada.",
+    "especificaciones": [
+      "Socket: LGA1700",
+      "Núcleos e hilos: 6 / 12",
+      "Frecuencia turbo máxima: 4,40 GHz",
+      "Caché Intel Smart Cache: 18 MB",
+      "Gráfica integrada: No",
+      "Código del fabricante: BX8071512400F"
+    ]
+  },
+  "CPU-INT-I5-14400F": {
+    "descripcion": "Procesador Intel de 14.ª generación con núcleos de rendimiento y eficiencia para jugar y ejecutar tareas en segundo plano. Verifica la BIOS de la placa LGA1700 y conecta el monitor a una gráfica dedicada.",
+    "especificaciones": [
+      "Socket: LGA1700",
+      "Núcleos e hilos: 10 (6 P + 4 E) / 16",
+      "Frecuencia turbo máxima: 4,70 GHz",
+      "Caché Intel Smart Cache: 20 MB",
+      "Gráfica integrada: No",
+      "Código del fabricante: BX8071514400F"
+    ]
+  },
+  "DEMO-07-001": {
+    "descripcion": "Gráfica dedicada orientada a juegos en Full HD. Sus 8 GB de memoria de video encajan con ese uso con ajustes acordes a cada juego. El tamaño y la refrigeración dependen del ensamblador.",
+    "especificaciones": [
+      "Memoria de video: 8 GB GDDR6",
+      "Núcleos CUDA: 3072",
+      "Arquitectura: NVIDIA Ada Lovelace",
+      "Tecnologías: DLSS 3 y trazado de rayos"
+    ]
+  },
+  "DEMO-07-002": {
+    "descripcion": "Gráfica dedicada para jugar a 1440p y acelerar aplicaciones compatibles con CUDA. La memoria de 12 GB deja margen para texturas y proyectos que requieren más memoria de video.",
+    "especificaciones": [
+      "Memoria de video: 12 GB GDDR6X",
+      "Núcleos CUDA: 7168",
+      "Arquitectura: NVIDIA Ada Lovelace",
+      "Tecnologías: DLSS 3 y trazado de rayos"
+    ]
+  },
+  "DEMO-07-003": {
+    "descripcion": "Gráfica de sobremesa orientada a juegos en 4K y creación de contenido. Antes de montarla conviene verificar las dimensiones y la alimentación del ensamblaje concreto.",
+    "especificaciones": [
+      "Memoria de video: 16 GB GDDR6X",
+      "Núcleos CUDA: 10240",
+      "Arquitectura: NVIDIA Ada Lovelace",
+      "Tecnologías: DLSS 3 y trazado de rayos"
+    ]
+  },
+  "DEMO-08-001": {
+    "descripcion": "Procesador de seis núcleos para actualizar un PC AM4 de juegos u ofimática. Verifica la compatibilidad de la BIOS de tu placa antes de instalarlo.",
+    "especificaciones": [
+      "Socket: AM4",
+      "Arquitectura: Zen 3",
+      "Memoria compatible: DDR4",
+      "Gráfica integrada: No, requiere tarjeta gráfica",
+      "Núcleos e hilos: 6 / 12",
+      "Frecuencia máxima: 4,4 GHz",
+      "TDP nominal: 65 W"
+    ]
+  },
+  "DEMO-08-002": {
+    "descripcion": "Procesador de ocho núcleos para multitarea, juegos y trabajo creativo en placas AM4 compatibles. El montaje requiere una gráfica dedicada y un disipador compatible.",
+    "especificaciones": [
+      "Socket: AM4",
+      "Arquitectura: Zen 3",
+      "Memoria compatible: DDR4",
+      "Gráfica integrada: No, requiere tarjeta gráfica",
+      "Núcleos e hilos: 8 / 16",
+      "Frecuencia máxima: 4,6 GHz",
+      "TDP nominal: 65 W"
+    ]
+  },
+  "DEMO-08-003": {
+    "descripcion": "Procesador de doce núcleos para renderizado, edición y otras tareas paralelas en una plataforma AM4. Revisa la BIOS y el dimensionamiento de la refrigeración antes de montarlo.",
+    "especificaciones": [
+      "Socket: AM4",
+      "Arquitectura: Zen 3",
+      "Memoria compatible: DDR4",
+      "Gráfica integrada: No, requiere tarjeta gráfica",
+      "Núcleos e hilos: 12 / 24",
+      "Frecuencia máxima: 4,8 GHz",
+      "TDP nominal: 105 W"
+    ]
+  },
+  "DEMO-09-001": {
+    "descripcion": "Placa ATX para un ordenador AMD AM5 con memoria DDR5. Resulta adecuada para un montaje de escritorio con conectividad inalámbrica integrada y almacenamiento NVMe.",
+    "especificaciones": [
+      "Formato: ATX",
+      "Socket y chipset: AMD AM5 / B650",
+      "Memoria: DDR5 DIMM",
+      "Almacenamiento: Ranuras M.2 para SSD NVMe",
+      "Conectividad: Wi-Fi integrado y Ethernet"
+    ]
+  },
+  "DEMO-09-002": {
+    "descripcion": "Placa Micro-ATX para montar un equipo AM5 en una caja más compacta. Conserva conectividad Wi-Fi y admite memoria DDR5 y SSD M.2.",
+    "especificaciones": [
+      "Formato: Micro-ATX",
+      "Socket y chipset: AMD AM5 / B650",
+      "Memoria: DDR5 DIMM",
+      "Almacenamiento: Ranuras M.2 para SSD NVMe",
+      "Conectividad: Wi-Fi integrado y Ethernet"
+    ]
+  },
+  "DEMO-09-003": {
+    "descripcion": "Placa ATX de la serie MAG para un montaje AM5 con memoria DDR5. Permite instalar unidades NVMe y conectar el equipo por red cableada o Wi-Fi.",
+    "especificaciones": [
+      "Formato: ATX",
+      "Socket y chipset: AMD AM5 / B650",
+      "Memoria: DDR5 DIMM",
+      "Almacenamiento: Ranuras M.2 para SSD NVMe",
+      "Conectividad: Wi-Fi integrado y Ethernet"
+    ]
+  },
+  "DEMO-10-001": {
+    "descripcion": "Memoria de perfil bajo para ampliar un sobremesa con ranuras DDR4. Los 16 GB encajan con ofimática, juegos y uso general. La frecuencia, latencia y cantidad de módulos dependen del kit concreto.",
+    "especificaciones": [
+      "Capacidad total: 16 GB",
+      "Tipo: DDR4",
+      "Formato: DIMM de sobremesa",
+      "Disipador: VENGEANCE LPX de perfil bajo",
+      "Frecuencia y módulos: Según código de kit"
+    ]
+  },
+  "DEMO-10-002": {
+    "descripcion": "Memoria de perfil bajo para ampliar un sobremesa con ranuras DDR4. Los 32 GB dejan margen para ejecutar varios programas al mismo tiempo. La frecuencia, latencia y cantidad de módulos dependen del kit concreto.",
+    "especificaciones": [
+      "Capacidad total: 32 GB",
+      "Tipo: DDR4",
+      "Formato: DIMM de sobremesa",
+      "Disipador: VENGEANCE LPX de perfil bajo",
+      "Frecuencia y módulos: Según código de kit"
+    ]
+  },
+  "DEMO-10-003": {
+    "descripcion": "Memoria de perfil bajo para ampliar un sobremesa con ranuras DDR4. Los 64 GB están orientados a edición o máquinas virtuales con mayor consumo de memoria. La frecuencia, latencia y cantidad de módulos dependen del kit concreto.",
+    "especificaciones": [
+      "Capacidad total: 64 GB",
+      "Tipo: DDR4",
+      "Formato: DIMM de sobremesa",
+      "Disipador: VENGEANCE LPX de perfil bajo",
+      "Frecuencia y módulos: Según código de kit"
+    ]
+  },
+  "DEMO-11-001": {
+    "descripcion": "Fuente ATX para un PC cuyo consumo encaje en 650 W. El cableado modular permite conectar los cables necesarios. Revisa los conectores del modelo de gráfica antes de elegirla.",
+    "especificaciones": [
+      "Potencia nominal: 650 W",
+      "Formato: ATX",
+      "Cableado: Totalmente modular",
+      "Conectores de GPU y certificación: Consultar revisión"
+    ]
+  },
+  "DEMO-11-002": {
+    "descripcion": "Fuente de 750 W para montajes ATX con gráfica dedicada. Su cableado modular facilita el montaje y deja más espacio libre en la caja.",
+    "especificaciones": [
+      "Potencia nominal: 750 W",
+      "Formato: ATX",
+      "Cableado: Totalmente modular",
+      "Conectores de GPU y certificación: Consultar revisión"
+    ]
+  },
+  "DEMO-11-003": {
+    "descripcion": "Fuente de 850 W orientada a montajes con mayor demanda de potencia. Comprueba los requisitos de la gráfica y utiliza los cables correspondientes a la revisión de la fuente.",
+    "especificaciones": [
+      "Potencia nominal: 850 W",
+      "Formato: ATX",
+      "Cableado: Totalmente modular",
+      "Conectores de GPU y certificación: Consultar revisión"
+    ]
+  },
+  "DEMO-12-001": {
+    "descripcion": "Semitorre con frontal perforado para montar un PC refrigerado por aire o con un radiador compatible. Comprueba la longitud de la gráfica y la altura del disipador.",
+    "especificaciones": [
+      "Formato: Semitorre ATX",
+      "Panel frontal: Perforado para flujo de aire",
+      "Longitud máxima de gráfica: 360 mm, verificar con radiador instalado",
+      "Altura máxima del disipador: 170 mm",
+      "Refrigeración líquida: No incluida"
+    ]
+  },
+  "DEMO-12-002": {
+    "descripcion": "Semitorre con espacio adicional para organizar cables y montar varios ventiladores o radiadores. Adecuada para equipos con componentes de mayor tamaño.",
+    "especificaciones": [
+      "Formato: Semitorre ATX",
+      "Panel frontal: Perforado",
+      "Longitud máxima de gráfica: 420 mm, según montaje",
+      "Altura máxima del disipador: 170 mm",
+      "Refrigeración líquida: No incluida"
+    ]
+  },
+  "DEMO-12-003": {
+    "descripcion": "Torre completa con frontal ventilado y espacio para montajes de gran formato. Ofrece más margen para refrigeración y unidades de almacenamiento que las semitorres de la gama.",
+    "especificaciones": [
+      "Formato: Torre completa",
+      "Panel frontal: Perforado",
+      "Placas compatibles: Mini-ITX, Micro-ATX, ATX y E-ATX según dimensiones",
+      "Altura máxima del disipador: 190 mm",
+      "Refrigeración líquida: No incluida"
+    ]
+  },
+  "DEMO-13-001": {
+    "descripcion": "SSD interno de 500 GB para instalar el sistema operativo y aplicaciones. Utiliza una ranura M.2 que admita PCIe para aprovechar la unidad.",
+    "especificaciones": [
+      "Capacidad: 500 GB",
+      "Formato: M.2 2280",
+      "Interfaz: PCIe 4.0 x4, NVMe",
+      "Lectura / escritura secuencial: Hasta 6900 / 5000 MB/s, según condiciones"
+    ]
+  },
+  "DEMO-13-002": {
+    "descripcion": "SSD NVMe de 1 TB para juegos o aplicaciones que realizan lecturas y escrituras frecuentes. El rendimiento máximo requiere una ranura PCIe 4.0 x4.",
+    "especificaciones": [
+      "Capacidad: 1 TB",
+      "Formato: M.2 2280",
+      "Interfaz: PCIe 4.0 x4, NVMe",
+      "Lectura / escritura secuencial: Hasta 7450 / 6900 MB/s, según condiciones"
+    ]
+  },
+  "DEMO-13-003": {
+    "descripcion": "SSD NVMe de 2 TB orientado a juegos, edición y bibliotecas de datos que requieren espacio y transferencias rápidas. Verifica la ranura M.2 y el espacio disponible.",
+    "especificaciones": [
+      "Capacidad: 2 TB",
+      "Formato: M.2 2280",
+      "Interfaz: PCIe 4.0 x4, NVMe",
+      "Lectura / escritura secuencial: Hasta 7450 / 6900 MB/s, según condiciones"
+    ]
+  },
+  "DEMO-14-001": {
+    "descripcion": "SSD interno SATA pensado para actualizar un ordenador compatible con unidades de 2,5 pulgadas. Los 500 GB encajan con un sistema operativo y aplicaciones. Requiere conexión SATA de datos y alimentación.",
+    "especificaciones": [
+      "Capacidad: 500 GB",
+      "Formato: 2,5 pulgadas",
+      "Interfaz: SATA 6 Gb/s",
+      "Lectura / escritura secuencial: Hasta 560 / 530 MB/s, según condiciones"
+    ]
+  },
+  "DEMO-14-002": {
+    "descripcion": "SSD interno SATA pensado para actualizar un ordenador compatible con unidades de 2,5 pulgadas. El espacio de 1 TB permite combinar aplicaciones con archivos de trabajo. Requiere conexión SATA de datos y alimentación.",
+    "especificaciones": [
+      "Capacidad: 1 TB",
+      "Formato: 2,5 pulgadas",
+      "Interfaz: SATA 6 Gb/s",
+      "Lectura / escritura secuencial: Hasta 560 / 530 MB/s, según condiciones"
+    ]
+  },
+  "DEMO-14-003": {
+    "descripcion": "SSD interno SATA pensado para actualizar un ordenador compatible con unidades de 2,5 pulgadas. Los 2 TB ofrecen espacio para bibliotecas locales y archivos de mayor tamaño. Requiere conexión SATA de datos y alimentación.",
+    "especificaciones": [
+      "Capacidad: 2 TB",
+      "Formato: 2,5 pulgadas",
+      "Interfaz: SATA 6 Gb/s",
+      "Lectura / escritura secuencial: Hasta 560 / 530 MB/s, según condiciones"
+    ]
+  },
+  "DEMO-15-001": {
+    "descripcion": "Disco mecánico WD Red Plus de 4 TB orientado a un NAS doméstico o de oficina. Permite montar almacenamiento compartido básico o ampliar un NAS con bahías libres. Verifica que el NAS admita el modelo exacto.",
+    "especificaciones": [
+      "Capacidad: 4 TB",
+      "Formato: 3,5 pulgadas",
+      "Interfaz: SATA 6 Gb/s",
+      "Grabación: CMR",
+      "Uso previsto: NAS compatible"
+    ]
+  },
+  "DEMO-15-002": {
+    "descripcion": "Disco mecánico WD Red Plus de 8 TB orientado a un NAS doméstico o de oficina. Ofrece espacio para copias, archivos compartidos y bibliotecas multimedia. Verifica que el NAS admita el modelo exacto.",
+    "especificaciones": [
+      "Capacidad: 8 TB",
+      "Formato: 3,5 pulgadas",
+      "Interfaz: SATA 6 Gb/s",
+      "Grabación: CMR",
+      "Uso previsto: NAS compatible"
+    ]
+  },
+  "DEMO-15-003": {
+    "descripcion": "Disco mecánico WD Red Plus de 12 TB orientado a un NAS doméstico o de oficina. Su capacidad está pensada para archivos voluminosos y copias centralizadas. Verifica que el NAS admita el modelo exacto.",
+    "especificaciones": [
+      "Capacidad: 12 TB",
+      "Formato: 3,5 pulgadas",
+      "Interfaz: SATA 6 Gb/s",
+      "Grabación: CMR",
+      "Uso previsto: NAS compatible"
+    ]
+  },
+  "DEMO-16-001": {
+    "descripcion": "SSD de bolsillo para mover archivos y respaldos entre equipos. Para alcanzar las velocidades anunciadas se necesita un puerto y un cable compatibles con USB a 10 Gb/s.",
+    "especificaciones": [
+      "Capacidad: 1 TB",
+      "Conector: USB-C",
+      "Interfaz: USB 3.2 Gen 2, 10 Gb/s",
+      "Lectura / escritura secuencial: Hasta 1050 / 1000 MB/s"
+    ]
+  },
+  "DEMO-16-002": {
+    "descripcion": "SSD externo con carcasa reforzada para transportar material de trabajo o fotografía. La protección IP65 se refiere a pruebas controladas de polvo y chorros de agua.",
+    "especificaciones": [
+      "Capacidad: 1 TB",
+      "Conector: USB-C",
+      "Interfaz: USB 3.2 Gen 2, 10 Gb/s",
+      "Lectura / escritura secuencial: Hasta 1050 / 1000 MB/s",
+      "Protección: IP65"
+    ]
+  },
+  "DEMO-16-003": {
+    "descripcion": "SSD portátil de 2 TB para proyectos grandes y transferencias frecuentes. La velocidad anunciada requiere un puerto USB 3.2 Gen 2x2 de 20 Gb/s.",
+    "especificaciones": [
+      "Capacidad: 2 TB",
+      "Conector: USB-C",
+      "Interfaz: USB 3.2 Gen 2x2, 20 Gb/s",
+      "Lectura / escritura secuencial: Hasta 2000 / 1950 MB/s en 2 TB"
+    ]
+  },
+  "DEMO-17-001": {
+    "descripcion": "Monitor Full HD compacto para juegos de ritmo rápido. El panel IPS de 23,8 pulgadas equilibra tamaño de escritorio y ángulos de visión. Su frecuencia máxima depende de la conexión utilizada.",
+    "especificaciones": [
+      "Pantalla: IPS de 23,8 pulgadas",
+      "Resolución: 1920 × 1080",
+      "Frecuencia máxima: 165 Hz",
+      "Entradas de video: HDMI y DisplayPort"
+    ]
+  },
+  "DEMO-17-002": {
+    "descripcion": "Monitor IPS de 27 pulgadas para jugar y trabajar a 1440p. El panel WQHD ofrece más espacio para ventanas y texto que una pantalla Full HD del mismo tamaño.",
+    "especificaciones": [
+      "Pantalla: IPS de 27 pulgadas",
+      "Resolución: 2560 × 1440",
+      "Frecuencia máxima: 170 Hz por DisplayPort en modo de sobreaceleración",
+      "Entradas de video: HDMI y DisplayPort"
+    ]
+  },
+  "DEMO-17-003": {
+    "descripcion": "Monitor Full HD de 24,5 pulgadas orientado a juegos competitivos. Para utilizar su frecuencia máxima, activa el modo de sobreaceleración y comprueba la conexión y la configuración de video.",
+    "especificaciones": [
+      "Pantalla: IPS de 24,5 pulgadas",
+      "Resolución: 1920 × 1080",
+      "Frecuencia máxima: 280 Hz por DisplayPort en modo de sobreaceleración",
+      "Entradas de video: HDMI y DisplayPort"
+    ]
+  },
+  "DEMO-18-001": {
+    "descripcion": "Monitor IPS de 27 pulgadas para ofimática, fotografía y reproducción 4K. La resolución UHD ofrece espacio para ventanas y detalle en imágenes. Puede conectarse por HDMI o DisplayPort.",
+    "especificaciones": [
+      "Pantalla: IPS de 27 pulgadas",
+      "Resolución: 3840 × 2160 (4K UHD)",
+      "Frecuencia: 60 Hz",
+      "Entradas de video: HDMI y DisplayPort",
+      "HDR: HDR10"
+    ]
+  },
+  "DEMO-18-002": {
+    "descripcion": "Monitor IPS 4K de 27 pulgadas para edición, productividad y conexión a portátiles compatibles con video por USB-C. La base permite ajustar la posición de la pantalla.",
+    "especificaciones": [
+      "Pantalla: IPS de 27 pulgadas",
+      "Resolución: 3840 × 2160 (4K UHD)",
+      "Frecuencia: 60 Hz",
+      "Entradas de video: HDMI, DisplayPort y USB-C",
+      "HDR: VESA DisplayHDR 400"
+    ]
+  },
+  "DEMO-18-003": {
+    "descripcion": "Monitor IPS 4K de 31,5 pulgadas para disponer de un área de trabajo amplia. Resulta adecuado para organizar documentos y líneas de tiempo o revisar contenido de alta resolución.",
+    "especificaciones": [
+      "Pantalla: IPS de 31,5 pulgadas",
+      "Resolución: 3840 × 2160 (4K UHD)",
+      "Frecuencia: 60 Hz",
+      "Entradas de video: HDMI y DisplayPort",
+      "HDR: HDR10"
+    ]
+  },
+  "DEMO-19-001": {
+    "descripcion": "Monitor curvo ultrapanorámico para organizar ventanas y jugar con un campo de visión amplio en títulos compatibles. Su panel VA está orientado a quien prioriza el contraste.",
+    "especificaciones": [
+      "Pantalla: VA curva de 34 pulgadas",
+      "Resolución: 3440 × 1440",
+      "Relación de aspecto: 21:9",
+      "Frecuencia máxima: 160 Hz por DisplayPort",
+      "Entradas de video: HDMI y DisplayPort"
+    ]
+  },
+  "DEMO-19-002": {
+    "descripcion": "Monitor curvo Nano IPS para juegos y trabajo con una superficie ultrapanorámica. Permite alcanzar una frecuencia superior a la estándar al habilitar la sobreaceleración en una conexión compatible.",
+    "especificaciones": [
+      "Pantalla: Nano IPS curva de 34 pulgadas",
+      "Resolución: 3440 × 1440",
+      "Relación de aspecto: 21:9",
+      "Frecuencia: 144 Hz, hasta 160 Hz en modo de sobreaceleración",
+      "Entradas de video: HDMI y DisplayPort"
+    ]
+  },
+  "DEMO-19-003": {
+    "descripcion": "Monitor UltraGear ultrapanorámico con panel VA curvo para juegos y multimedia. Su base ajustable ayuda a adaptar la altura de una pantalla ancha al puesto de trabajo.",
+    "especificaciones": [
+      "Pantalla: VA curva de 34 pulgadas",
+      "Resolución: 3440 × 1440",
+      "Relación de aspecto: 21:9",
+      "Frecuencia máxima: 160 Hz por DisplayPort",
+      "Entradas de video: HDMI y DisplayPort",
+      "Sincronización: AMD FreeSync Premium"
+    ]
+  },
+  "DEMO-20-001": {
+    "descripcion": "Brazo ajustable para liberar espacio en el escritorio y acercar o elevar una pantalla. Comprueba el patrón VESA, el peso sin base y el grosor del tablero antes de montarlo.",
+    "especificaciones": [
+      "Montaje: Escritorio",
+      "Pantallas: 1",
+      "Patrones VESA: 75 × 75 y 100 × 100 mm",
+      "Ajustes: Altura, giro e inclinación"
+    ]
+  },
+  "DEMO-20-002": {
+    "descripcion": "Soporte articulado que permite alinear dos monitores lado a lado y ajustar su posición. Verifica por separado el peso sin base y el ancho de cada pantalla.",
+    "especificaciones": [
+      "Montaje: Escritorio",
+      "Pantallas: 2 en paralelo",
+      "Patrones VESA: 75 × 75 y 100 × 100 mm",
+      "Ajustes: Brazos articulados"
+    ]
+  },
+  "DEMO-20-003": {
+    "descripcion": "Brazo de escritorio para una pantalla de gran formato. Comprueba el peso sin base, la profundidad del monitor y el anclaje VESA, especialmente si el panel es curvo.",
+    "especificaciones": [
+      "Montaje: Escritorio",
+      "Pantallas: 1",
+      "Tipo de soporte: Brazo HX de alta capacidad",
+      "Ajustes: Altura, giro e inclinación",
+      "Compatibilidad: Verificar peso, profundidad y patrón VESA"
+    ]
+  },
+  "DEMO-21-001": {
+    "descripcion": "Teclado mecánico compacto con conexión por cable. El formato TKL deja libre más superficie para el ratón y conserva las teclas de función y el bloque de navegación.",
+    "especificaciones": [
+      "Formato: TKL sin teclado numérico",
+      "Conexión: USB por cable",
+      "Interruptores: Mecánicos táctiles",
+      "Retroiluminación: Blanca"
+    ]
+  },
+  "DEMO-21-002": {
+    "descripcion": "Teclado mecánico inalámbrico de perfil bajo para jugar o trabajar con menos volumen en el escritorio. Permite alternar entre el receptor de juego y Bluetooth.",
+    "especificaciones": [
+      "Formato: TKL de perfil bajo",
+      "Conexión: LIGHTSPEED, Bluetooth o USB por cable",
+      "Interruptores: Mecánicos de perfil bajo, según variante",
+      "Retroiluminación: LIGHTSYNC RGB"
+    ]
+  },
+  "DEMO-21-003": {
+    "descripcion": "Teclado mecánico compacto de perfil bajo con conectividad inalámbrica para varios dispositivos. El diseño TKL conserva las teclas de función sin ocupar el espacio del teclado numérico.",
+    "especificaciones": [
+      "Formato: TKL de perfil bajo",
+      "Conexión inalámbrica: LIGHTSPEED y Bluetooth",
+      "Interruptores: Logitech GL, según variante",
+      "Retroiluminación: LIGHTSYNC RGB"
+    ]
+  },
+  "DEMO-22-001": {
+    "descripcion": "Ratón inalámbrico de diseño ambidiestro para juego competitivo. Sus botones laterales extraíbles permiten adaptar la configuración a la mano con la que se utiliza.",
+    "especificaciones": [
+      "Conexión: LIGHTSPEED por receptor USB",
+      "Sensor: HERO",
+      "Peso anunciado: 80 g",
+      "Diseño: Ambidiestro con botones laterales extraíbles"
+    ]
+  },
+  "DEMO-22-002": {
+    "descripcion": "Ratón inalámbrico ultraligero para juegos que requieren mover el cursor con frecuencia. Su peso reducido favorece los desplazamientos rápidos sobre la alfombrilla.",
+    "especificaciones": [
+      "Conexión: LIGHTSPEED por receptor USB",
+      "Sensor: HERO 25K",
+      "Peso anunciado: Menos de 63 g",
+      "Carga: Micro-USB"
+    ]
+  },
+  "DEMO-22-003": {
+    "descripcion": "Ratón inalámbrico de segunda generación para juego competitivo. Mantiene una carcasa ligera y añade carga USB-C e interruptores híbridos LIGHTFORCE.",
+    "especificaciones": [
+      "Conexión: LIGHTSPEED por receptor USB",
+      "Sensor: HERO 2",
+      "Peso anunciado: 60 g",
+      "Carga: USB-C",
+      "Interruptores: LIGHTFORCE"
+    ]
+  },
+  "DEMO-23-001": {
+    "descripcion": "Auriculares circumaurales con cable para jugar y hablar por voz. El micrófono se puede desmontar y la tarjeta USB permite funciones de audio en equipos compatibles.",
+    "especificaciones": [
+      "Conexión: Cable de 3,5 mm y tarjeta USB",
+      "Transductores: PRO-G de 50 mm",
+      "Micrófono: De brazo desmontable",
+      "Formato: Circumaural"
+    ]
+  },
+  "DEMO-23-002": {
+    "descripcion": "Auriculares inalámbricos con receptor USB para juego y chat de voz. La diadema de suspensión reparte el peso y el micrófono se desmonta para escuchar sin el brazo delante.",
+    "especificaciones": [
+      "Conexión: LIGHTSPEED por receptor USB",
+      "Transductores: PRO-G de 40 mm",
+      "Micrófono: De brazo desmontable",
+      "Iluminación: LIGHTSYNC RGB"
+    ]
+  },
+  "DEMO-23-003": {
+    "descripcion": "Auriculares inalámbricos ligeros para jugar y escuchar audio. Puedes usar el receptor LIGHTSPEED o una conexión Bluetooth, según el dispositivo al que los conectes.",
+    "especificaciones": [
+      "Conexión: LIGHTSPEED y Bluetooth",
+      "Transductores: 40 mm",
+      "Micrófonos: Doble micrófono integrado con formación de haz",
+      "Peso anunciado: 165 g"
+    ]
+  },
+  "DEMO-24-001": {
+    "descripcion": "Cámara web para videollamadas y grabación con opción 4K. Permite seleccionar una resolución menor para obtener más cuadros por segundo cuando la plataforma y el puerto son compatibles.",
+    "especificaciones": [
+      "Video máximo: 4K a 30 fps",
+      "Modo alternativo: Full HD a 60 fps",
+      "Conexión: USB",
+      "Enfoque: Automático"
+    ]
+  },
+  "DEMO-24-002": {
+    "descripcion": "Cámara web orientada a streaming y creación de contenido. Admite Full HD a 60 fps y montaje en orientación horizontal o vertical. Requiere un puerto USB-C compatible.",
+    "especificaciones": [
+      "Video máximo: Full HD a 60 fps",
+      "Conexión: USB-C",
+      "Enfoque: Automático",
+      "Orientación: Horizontal o vertical"
+    ]
+  },
+  "DEMO-24-003": {
+    "descripcion": "Cámara web para videollamadas y directos. El modo Full HD aporta detalle y el modo a 60 fps prioriza la fluidez con resolución HD.",
+    "especificaciones": [
+      "Modos de video: 1080p a 30 fps o 720p a 60 fps",
+      "Conexión: USB-A",
+      "Enfoque: Automático",
+      "Audio: Dos micrófonos integrados"
+    ]
+  },
+  "DEMO-25-001": {
+    "descripcion": "Multifunción monocromo para impresión, copia y escaneo en una oficina pequeña. Puede conectarse por Wi-Fi o USB y permite imprimir documentos a doble cara.",
+    "especificaciones": [
+      "Funciones: Impresión, copia y escaneo",
+      "Tecnología: Láser monocromo",
+      "Formato de papel: A4",
+      "Impresión a doble cara: Automática",
+      "Conectividad: Wi-Fi y USB"
+    ]
+  },
+  "DEMO-25-002": {
+    "descripcion": "Multifunción monocromo para compartir por red cableada. El alimentador automático facilita escanear o copiar varios originales consecutivos.",
+    "especificaciones": [
+      "Funciones: Impresión, copia y escaneo",
+      "Tecnología: Láser monocromo",
+      "Formato de papel: A4",
+      "Impresión a doble cara: Automática",
+      "Conectividad: Ethernet y USB",
+      "Alimentador automático: Sí"
+    ]
+  },
+  "DEMO-25-003": {
+    "descripcion": "Multifunción láser monocromo para un puesto de oficina con impresión, escaneo, copia y fax. El Wi-Fi facilita compartir la impresora sin cable de red.",
+    "especificaciones": [
+      "Funciones: Impresión, copia, escaneo y fax",
+      "Tecnología: Láser monocromo",
+      "Formato de papel: A4",
+      "Impresión a doble cara: Automática",
+      "Conectividad: Wi-Fi, Ethernet y USB",
+      "Alimentador automático: Sí"
+    ]
+  },
+  "DEMO-26-001": {
+    "descripcion": "Router tribanda para redes con equipos Wi-Fi 6E y dispositivos de generaciones anteriores. La banda de 6 GHz se utiliza con clientes compatibles y donde esté habilitada.",
+    "especificaciones": [
+      "Wi-Fi: Wi-Fi 6E tribanda AXE5400",
+      "Bandas: 2,4, 5 y 6 GHz",
+      "Ethernet: Puertos WAN y LAN Gigabit",
+      "Formato: Router independiente"
+    ]
+  },
+  "DEMO-26-002": {
+    "descripcion": "Router Wi-Fi 7 tribanda para una red doméstica o de oficina con dispositivos multigigabit. Incorpora puertos de 2,5 Gb/s para conexiones cableadas compatibles.",
+    "especificaciones": [
+      "Wi-Fi: Wi-Fi 7 tribanda BE9300",
+      "Bandas: 2,4, 5 y 6 GHz",
+      "Ethernet: 1 WAN y 4 LAN de 2,5 Gb/s",
+      "Formato: Router independiente"
+    ]
+  },
+  "DEMO-26-003": {
+    "descripcion": "Router Wi-Fi 7 tribanda para redes con enlaces de alta velocidad. Sus puertos multigigabit permiten conectar un NAS, un equipo de escritorio o el acceso de Internet que admitan esas velocidades.",
+    "especificaciones": [
+      "Wi-Fi: Wi-Fi 7 tribanda BE19000",
+      "Bandas: 2,4, 5 y 6 GHz",
+      "Ethernet: 10 Gb/s y 2,5 Gb/s según puerto",
+      "Formato: Router independiente"
+    ]
+  },
+  "DEMO-27-001": {
+    "descripcion": "Switch Gigabit para ampliar la cantidad de conexiones cableadas. Sus funciones de administración permiten segmentar dispositivos con VLAN y priorizar tráfico con QoS.",
+    "especificaciones": [
+      "Puertos: 8 RJ45 Gigabit",
+      "Gestión: Easy Smart",
+      "Funciones: VLAN y QoS",
+      "Alimentación PoE: No"
+    ]
+  },
+  "DEMO-27-002": {
+    "descripcion": "Switch Gigabit para conectar y alimentar por el mismo cable puntos de acceso, teléfonos o cámaras PoE compatibles. Verifica el presupuesto de potencia para la revisión exacta.",
+    "especificaciones": [
+      "Puertos: 8 RJ45 Gigabit",
+      "Puertos PoE: 4",
+      "Gestión: Easy Smart",
+      "Funciones: VLAN y QoS"
+    ]
+  },
+  "DEMO-27-003": {
+    "descripcion": "Switch gestionable para redes pequeñas con puntos de acceso u otros equipos PoE. Puede integrarse en Omada para administrar los dispositivos de red desde un controlador compatible.",
+    "especificaciones": [
+      "Puertos: 8 RJ45 Gigabit",
+      "Puertos PoE+: 4",
+      "Gestión: Omada SDN o local",
+      "Funciones: VLAN y QoS"
+    ]
+  },
+  "DEMO-28-001": {
+    "descripcion": "Sistema Wi-Fi 6 Mesh para repartir la conexión entre varias habitaciones. Cada unidad Deco forma parte de una misma red. Confirma la cantidad de unidades de la presentación.",
+    "especificaciones": [
+      "Wi-Fi: Wi-Fi 6 AX1800",
+      "Bandas: 2,4 y 5 GHz",
+      "Red: TP-Link Deco Mesh",
+      "Presentación: Cantidad de unidades según paquete"
+    ]
+  },
+  "DEMO-28-002": {
+    "descripcion": "Sistema Wi-Fi 6 Mesh para ampliar la cobertura con varios nodos y conectarlos por cable cuando sea posible. El número de unidades necesario depende de la distribución y construcción del espacio.",
+    "especificaciones": [
+      "Wi-Fi: Wi-Fi 6 AX3000",
+      "Bandas: 2,4 y 5 GHz",
+      "Red: TP-Link Deco Mesh",
+      "Presentación: Cantidad de unidades según paquete"
+    ]
+  },
+  "DEMO-28-003": {
+    "descripcion": "Sistema Wi-Fi 6E Mesh tribanda con banda de 6 GHz. Puede utilizar esa banda para el enlace entre nodos o para dispositivos compatibles, según la configuración.",
+    "especificaciones": [
+      "Wi-Fi: Wi-Fi 6E AXE5400",
+      "Bandas: 2,4, 5 y 6 GHz",
+      "Red: TP-Link Deco Mesh",
+      "Presentación: Cantidad de unidades según paquete"
+    ]
+  },
+  "DEMO-29-001": {
+    "descripcion": "NAS de dos bahías para centralizar documentos, fotos y copias de seguridad en casa o en una oficina pequeña. Se administra desde DiskStation Manager y requiere instalar unidades compatibles.",
+    "especificaciones": [
+      "Bahías: 2 SATA",
+      "Memoria RAM: 1 GB",
+      "Red: 1 puerto Gigabit Ethernet",
+      "Sistema: Synology DSM",
+      "Discos incluidos: No"
+    ]
+  },
+  "DEMO-29-002": {
+    "descripcion": "NAS de dos bahías para compartir archivos y automatizar copias en una red local. Su plataforma Intel y sus dos conexiones de red están orientadas a un uso doméstico o de oficina más exigente.",
+    "especificaciones": [
+      "Bahías: 2 SATA",
+      "Procesador: Intel Celeron J4125",
+      "Memoria RAM de fábrica: 2 GB",
+      "Red: 2 puertos Gigabit Ethernet",
+      "Sistema: Synology DSM",
+      "Discos incluidos: No"
+    ]
+  },
+  "DEMO-29-003": {
+    "descripcion": "NAS de cuatro bahías para organizar almacenamiento compartido y copias de varios equipos. Las bahías adicionales permiten elegir una configuración de discos acorde a los requisitos de capacidad y redundancia.",
+    "especificaciones": [
+      "Bahías: 4 SATA",
+      "Procesador: Intel Celeron J4125",
+      "Memoria RAM de fábrica: 2 GB",
+      "Red: 2 puertos Gigabit Ethernet",
+      "Sistema: Synology DSM",
+      "Discos incluidos: No"
+    ]
+  },
+  "GPU-MSI-3060-V2X": {
+    "descripcion": "Gráfica MSI con doble ventilador para juegos en Full HD y aplicaciones aceleradas por GPU. Cuenta con 12 GB de memoria de video y se instala en una ranura PCIe de sobremesa.",
+    "especificaciones": [
+      "Memoria de video: 12 GB GDDR6",
+      "Arquitectura: NVIDIA Ampere",
+      "Refrigeración: Dos ventiladores",
+      "Modelo: VENTUS 2X 12G OC"
+    ]
+  },
+  "GPU-MSI-4060-V2X": {
+    "descripcion": "Gráfica MSI Ada Lovelace de doble ventilador orientada a Full HD. Permite usar DLSS 3 en juegos compatibles. Revisa el espacio de la caja y los conectores de la fuente.",
+    "especificaciones": [
+      "Memoria de video: 8 GB GDDR6",
+      "Arquitectura: NVIDIA Ada Lovelace",
+      "Refrigeración: Dos ventiladores",
+      "Modelo: VENTUS 2X BLACK 8G OC"
+    ]
+  },
+  "GPU-MSI-5060-V2X": {
+    "descripcion": "Gráfica MSI Blackwell de 8 GB con refrigeración de doble ventilador. Está orientada a montajes de juego en Full HD con tecnologías RTX compatibles.",
+    "especificaciones": [
+      "Memoria de video: 8 GB GDDR7",
+      "Arquitectura: NVIDIA Blackwell",
+      "Refrigeración: Dos ventiladores",
+      "Modelo: VENTUS 2X OC"
+    ]
+  },
+  "MB-MSI-B550M-VDH-WIFI": {
+    "descripcion": "Placa Micro-ATX para montar un sobremesa AM4 con DDR4 y Wi-Fi integrado. Si se usa un Ryzen 5 5600, verifica la BIOS y utiliza una tarjeta gráfica dedicada.",
+    "especificaciones": [
+      "Formato: Micro-ATX",
+      "Socket y chipset: AM4 / AMD B550",
+      "Memoria: DDR4 DIMM",
+      "Almacenamiento: M.2 y SATA",
+      "Conectividad: Wi-Fi integrado"
+    ]
+  },
+  "MB-MSI-B650M-P": {
+    "descripcion": "Placa Micro-ATX para montar un sobremesa AM5 compacto con DDR5 y almacenamiento NVMe. Verifica la versión de BIOS si se combina con un Ryzen 9000.",
+    "especificaciones": [
+      "Formato: Micro-ATX",
+      "Socket y chipset: AM5 / AMD B650",
+      "Memoria: DDR5 DIMM",
+      "Almacenamiento: M.2 y SATA"
+    ]
+  },
+  "MB-MSI-B760M-P-D4": {
+    "descripcion": "Placa Micro-ATX para procesadores Intel LGA1700 con memoria DDR4. Comprueba la BIOS para Intel Core de 14.ª generación y usa gráfica dedicada con los modelos F.",
+    "especificaciones": [
+      "Formato: Micro-ATX",
+      "Socket y chipset: LGA1700 / Intel B760",
+      "Memoria: DDR4 DIMM",
+      "Almacenamiento: M.2 y SATA"
+    ]
+  },
+  "PSU-COR-RM750E": {
+    "descripcion": "Fuente ATX modular de 750 W para equipos con gráfica dedicada. Usa los cables que correspondan a esta unidad y revisa los conectores disponibles para tu tarjeta gráfica.",
+    "especificaciones": [
+      "Potencia nominal: 750 W",
+      "Formato: ATX",
+      "Cableado: Totalmente modular",
+      "Eficiencia anunciada: 80 PLUS Gold",
+      "Conectores de GPU: Según revisión",
+      "Formatos de caja: Compatible con la semitorre Corsair 4000D Airflow"
+    ]
+  },
+  "RAM-KF-D4-16-3200": {
+    "descripcion": "Kit de dos módulos DIMM para un sobremesa con DDR4. Instala los módulos en las ranuras recomendadas por la placa y revisa el perfil de memoria para alcanzar la velocidad anunciada.",
+    "especificaciones": [
+      "Capacidad: 16 GB (2 × 8 GB)",
+      "Tipo y formato: DDR4 DIMM de sobremesa",
+      "Velocidad nominal: 3200 MT/s",
+      "Compatibilidad: Placas DDR4",
+      "Instalación: Ranuras A2 y B2 en las placas MSI B550M PRO-VDH WIFI y PRO B760M-P DDR4"
+    ]
+  },
+  "RAM-KF-D5-32-5200": {
+    "descripcion": "Kit DDR5 de dos módulos para juegos, trabajo y multitarea. La velocidad efectiva depende del procesador, la BIOS y el perfil compatible con el código exacto del kit.",
+    "especificaciones": [
+      "Capacidad: 32 GB (2 × 16 GB)",
+      "Tipo y formato: DDR5 DIMM de sobremesa",
+      "Velocidad nominal: 5200 MT/s",
+      "Compatibilidad: Placas DDR5",
+      "Instalación: Ranuras A2 y B2 en MSI PRO B650M-P"
+    ]
+  },
+  "SSD-KIN-NV3-1TB": {
+    "descripcion": "SSD NVMe de 1 TB para el sistema, aplicaciones y juegos. Para aprovechar el rendimiento anunciado debe instalarse en una ranura M.2 compatible con PCIe 4.0 x4.",
+    "especificaciones": [
+      "Capacidad: 1 TB",
+      "Formato: M.2 2280",
+      "Interfaz: PCIe 4.0 x4, NVMe",
+      "Lectura / escritura secuencial: Hasta 6000 / 4000 MB/s, según condiciones",
+      "Instalación recomendada: Ranura M.2 principal de las placas MSI compatibles del catálogo"
+    ]
+  }
+}

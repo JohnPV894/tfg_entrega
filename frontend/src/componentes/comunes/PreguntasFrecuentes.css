@@ -1,0 +1,46 @@
+.ayuda-pagina { padding-block: 1.5rem 3rem; }
+.ayuda-encabezado { margin-block: 1rem 1.5rem; }
+.ayuda-encabezado h1 { margin: 0 0 .45rem; font-size: clamp(1.7rem, 3.5vw, 2.45rem); }
+.ayuda-encabezado p { margin: 0; color: var(--color-texto-tenue); }
+.ayuda-pagina .preguntas-frecuentes { max-width: 52rem; }
+.ayuda-busqueda { display: grid; gap: .35rem; max-width: 26rem; margin-bottom: 1.15rem; font-weight: 600; }
+.ayuda-busqueda input {
+  min-height: 44px;
+  padding: .5rem .75rem;
+  border: 1px solid var(--color-borde-fuerte);
+  border-radius: var(--radio-pequeno);
+  background: var(--color-superficie);
+  color: inherit;
+  font: inherit;
+  font-weight: 400;
+}
+.ayuda-contacto { margin-top: 1.25rem; }
+.preguntas-frecuentes { display: grid; gap: 1rem; }
+.preguntas-frecuentes section {
+  padding: .8rem clamp(.8rem, 3vw, 1.35rem);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-mediano);
+  background: var(--color-superficie);
+  scroll-margin-top: 1rem;
+}
+.preguntas-frecuentes :is(h2, h3) { margin: .2rem 0 .35rem; color: var(--color-acento-interaccion); font-size: 1rem; }
+.preguntas-frecuentes details { padding: .18rem 0; }
+.preguntas-frecuentes details + details { border-top: 1px solid var(--color-borde); }
+.preguntas-frecuentes summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem;
+  min-height: 44px;
+  padding: .35rem;
+  border-radius: var(--radio-pequeno);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.preguntas-frecuentes summary::-webkit-details-marker { display: none; }
+.preguntas-frecuentes summary:hover { background: var(--color-superficie-alterna); }
+.preguntas-frecuentes summary svg { flex: none; color: var(--color-acento-interaccion); }
+.preguntas-frecuentes details[open] svg { transform: rotate(180deg); }
+.preguntas-frecuentes details p { margin: .1rem .35rem .7rem; max-width: 67ch; color: var(--color-texto-tenue); }
+.preguntas-frecuentes a { color: var(--color-acento-interaccion); text-decoration: underline; text-underline-offset: .15em; }

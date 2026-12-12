@@ -1,0 +1,147 @@
+.menu-ampliado-fondo {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 150;
+  padding-top: 6px;
+}
+
+.menu-ampliado-panel {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  background: var(--color-blanco);
+  color: var(--color-texto);
+  border-radius: var(--radio-pequeno);
+  border: 1px solid var(--color-borde-fuerte);
+}
+
+.menu-ampliado-barra-lateral {
+  background: var(--color-superficie-alterna);
+  border-right: 1px solid var(--color-borde);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.menu-ampliado-categoria-boton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 10px;
+  border: 1px solid transparent;
+  border-radius: var(--radio-pequeno);
+  background: transparent;
+  color: var(--color-tinta);
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.menu-ampliado-categoria-boton__izquierda {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu-ampliado-categoria-boton:hover,
+.menu-ampliado-categoria-boton.esta-seleccionado {
+  background: var(--color-acento);
+  color: var(--color-blanco);
+}
+
+.menu-ampliado-configurador-boton {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 10px;
+  border-radius: var(--radio-pequeno);
+  border: 1px solid var(--color-borde-fuerte);
+  background: var(--color-ambar);
+  color: var(--color-tinta);
+  font-weight: 600;
+  font-size: 0.83rem;
+  cursor: pointer;
+}
+
+.menu-ampliado-contenido {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.menu-ampliado-contenido__encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.menu-ampliado-contenido__antetitulo {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-acento);
+  margin-bottom: 2px;
+}
+
+.menu-ampliado-contenido__encabezado h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--color-tinta);
+}
+
+.menu-ampliado-subcuadricula {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.menu-ampliado-subenlace {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  border-radius: var(--radio-pequeno);
+  border: 1px solid var(--color-borde);
+  background: var(--color-superficie-alterna);
+  font-size: 0.86rem;
+  color: var(--color-texto);
+}
+
+.menu-ampliado-subenlace:hover {
+  border-color: var(--color-acento);
+  color: var(--color-acento);
+}
+
+.menu-ampliado-promocion-franja {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radio-pequeno);
+  background: var(--color-tinta);
+  color: var(--color-blanco);
+  font-size: 0.84rem;
+}
+
+.menu-ampliado-promocion-franja__insignia {
+  background: var(--color-ambar);
+  color: var(--color-tinta);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 3px;
+}

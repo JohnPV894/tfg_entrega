@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS corebyte_metodos_pago (
+  usuario_id INT UNSIGNED NOT NULL PRIMARY KEY,
+  contenido VARBINARY(1024) NOT NULL,
+  FOREIGN KEY (usuario_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB;

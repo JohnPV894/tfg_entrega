@@ -1,0 +1,31 @@
+.calificacion-estrellas {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.76rem;
+}
+
+.calificacion-estrellas__iconos {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.calificacion-estrella {
+  color: #cbd5e1;
+  fill: #e2e8f0;
+}
+
+.calificacion-estrella--llena {
+  color: var(--color-ambar);
+  fill: var(--color-ambar);
+}
+
+.calificacion-estrellas__puntuacion {
+  font-weight: 700;
+  color: var(--color-texto);
+}
+
+.calificacion-estrellas__conteo {
+  color: var(--color-texto-claro);
+}

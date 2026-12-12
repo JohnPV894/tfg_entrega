@@ -1,0 +1,485 @@
+{
+  "DEMO-01-001": {
+    "resumen": "Portátil gaming de 15,6 pulgadas con plataforma AMD Ryzen.",
+    "descripcion": "El TUF Gaming A15 combina una pantalla integrada de 15,6 pulgadas con una plataforma AMD para jugar y llevar el equipo de un lugar a otro. La resolución y la frecuencia del panel influyen en la fluidez y cambian según la edición de la familia.",
+    "fuente": "https://press.asus.com/news/press-releases/3329/",
+    "grupos": {
+      "Pantalla y formato": [
+        "* Pantalla: 15,6 pulgadas",
+        "Paneles de la edición 2023: Full HD a 144 Hz o QHD a 165 Hz, según variante"
+      ],
+      "Rendimiento": [
+        "Procesador: AMD Ryzen, según generación y variante",
+        "Gráfica: NVIDIA GeForce para portátiles, según variante",
+        "Memoria RAM y almacenamiento: Opciones DDR5 y SSD PCIe en la edición 2023"
+      ],
+      "Conectividad": [
+        "Edición 2023: HDMI, USB-A, USB-C y Ethernet RJ-45"
+      ],
+      "Batería y movilidad": [
+        "Batería y peso de referencia: 90 Wh y 2,2 kg en la edición 2023",
+        "Cargador: Potencia y accesorios según variante"
+      ]
+    }
+  },
+  "DEMO-01-002": {
+    "resumen": "Portátil gaming de 15,6 pulgadas con plataforma Intel Core.",
+    "descripcion": "El TUF Gaming F15 reúne un panel de 15,6 pulgadas y una plataforma Intel para jugar desde el escritorio o mover el equipo entre espacios. ASUS ofrece distintas combinaciones de pantalla y gráfica bajo el mismo nombre comercial.",
+    "fuente": "https://press.asus.com/news/press-releases/3329/",
+    "grupos": {
+      "Pantalla y formato": [
+        "* Pantalla: 15,6 pulgadas",
+        "Panel y frecuencia: Dependen de la edición"
+      ],
+      "Rendimiento": [
+        "Procesador: Intel Core, según generación y variante",
+        "Gráfica: NVIDIA GeForce para portátiles, según variante",
+        "Almacenamiento: Opciones SSD PCIe según edición"
+      ],
+      "Conectividad": [
+        "Edición 2023: HDMI, USB-A, USB-C y Ethernet RJ-45"
+      ],
+      "Batería y movilidad": [
+        "Batería y peso de referencia: 90 Wh y 2,2 kg en la edición 2023",
+        "Cargador: Potencia y accesorios según variante"
+      ]
+    }
+  },
+  "DEMO-01-003": {
+    "resumen": "Portátil gaming con pantalla amplia de 17,3 pulgadas y plataforma AMD Ryzen.",
+    "descripcion": "El TUF Gaming A17 está pensado para jugar en una pantalla integrada de mayor tamaño. Las opciones de alta frecuencia permiten escoger entre distintas resoluciones y niveles de fluidez según la generación y la configuración.",
+    "fuente": "https://press.asus.com/news/press-releases/3329/",
+    "grupos": {
+      "Pantalla y formato": [
+        "* Pantalla: 17,3 pulgadas",
+        "Paneles de la edición 2023: Full HD a 144 Hz o QHD a 240 Hz, según variante"
+      ],
+      "Rendimiento": [
+        "Procesador: AMD Ryzen, según generación y variante",
+        "Gráfica: NVIDIA GeForce para portátiles, según variante",
+        "Memoria RAM y almacenamiento: Opciones DDR5 y SSD PCIe en la edición 2023"
+      ],
+      "Conectividad": [
+        "Edición 2023: HDMI, USB-A, USB-C y Ethernet RJ-45"
+      ],
+      "Batería y movilidad": [
+        "Batería y peso de referencia: 90 Wh y 2,6 kg en la edición 2023",
+        "Cargador: Potencia y accesorios según variante"
+      ]
+    }
+  },
+  "DEMO-02-001": {
+    "resumen": "Ultraportátil con pantalla OLED de 14 pulgadas para productividad y movilidad.",
+    "descripcion": "El Zenbook 14 OLED UX3402 está orientado al trabajo móvil, la lectura y la edición ligera. Su pantalla de formato 16:10 ofrece más espacio vertical para revisar documentos, navegar y trabajar con varias ventanas.",
+    "fuente": "https://www.asus.com/uk/laptops/for-home/zenbook/zenbook-14-oled-ux3402/techspec/",
+    "grupos": {
+      "Pantalla y formato": [
+        "* Pantalla: OLED de 14 pulgadas",
+        "Relación de aspecto: 16:10",
+        "Opción de panel: OLED 2,8K a 90 Hz, según variante"
+      ],
+      "Rendimiento": [
+        "Procesador: Intel Core, según variante",
+        "Memoria RAM: LPDDR5 integrada, según variante",
+        "Almacenamiento: SSD M.2 NVMe, capacidad según variante"
+      ],
+      "Conectividad": [
+        "Puertos de la familia: USB-A, Thunderbolt 4 por USB-C, HDMI y lector microSD"
+      ],
+      "Batería y movilidad": [
+        "Batería y peso de referencia: 75 Wh y 1,39 kg en las variantes documentadas",
+        "Cargador compatible: USB-C de 65 W, inclusión según región y variante"
+      ]
+    }
+  },
+  "DEMO-02-002": {
+    "resumen": "Portátil de 15,6 pulgadas para estudio, videollamadas y tareas cotidianas.",
+    "descripcion": "El Vivobook 15 X1504 está orientado a navegar, trabajar con documentos y seguir clases en línea. El formato de 15,6 pulgadas ofrece espacio para dividir la pantalla entre apuntes, navegador y aplicaciones de oficina.",
+    "fuente": "https://www.asus.com/laptops/for-home/vivobook/asus-vivobook-15-x1504/techspec/",
+    "grupos": {
+      "Pantalla y formato": [
+        "* Pantalla: 15,6 pulgadas Full HD",
+        "Panel: 60 Hz en las configuraciones documentadas"
+      ],
+      "Rendimiento": [
+        "Procesador: Intel Core, según variante",
+        "Memoria RAM: DDR4, capacidad según variante",
+        "Almacenamiento: SSD M.2 NVMe, capacidad según variante"
+      ],
+      "Conectividad": [
+        "Video: HDMI 1.4",
+        "Datos y audio: USB-A, USB-C para datos y conector combinado de 3,5 mm"
+      ],
+      "Batería y movilidad": [
+        "Batería y peso de referencia: 42 Wh y 1,70 kg en las variantes documentadas",
+        "Cargador compatible: 45 W, conector e inclusión según variante"
+      ]
+    }
+  },
+  "DEMO-02-003": {
+    "resumen": "Portátil profesional de 14 pulgadas para ofimática y trabajo híbrido.",
+    "descripcion": "El ExpertBook B1 B1402 combina un formato de 14 pulgadas con una pantalla antirreflejo. Está orientado a documentos, presentaciones y reuniones, con variantes de procesador y conectividad para distintos entornos de oficina.",
+    "fuente": "https://www.asus.com/laptops/for-work/expertbook/expertbook-b1-b1402-13th-gen-intel/techspec/",
+    "grupos": {
+      "Pantalla y formato": [
+        "* Pantalla: 14 pulgadas con acabado antirreflejo",
+        "Resolución: Depende de la variante"
+      ],
+      "Rendimiento": [
+        "Procesador: Intel Core, según revisión",
+        "Memoria RAM: DDR4 con ranura SO-DIMM, capacidad según variante",
+        "Almacenamiento: SSD M.2 NVMe, capacidad según variante"
+      ],
+      "Conectividad": [
+        "Puertos de la familia: USB-C, USB-A y HDMI"
+      ],
+      "Batería y movilidad": [
+        "Batería de referencia: 42 Wh en la edición Intel de 13.ª generación",
+        "Peso de referencia: Desde 1,46 kg en esa edición",
+        "Cargador compatible: USB-C de 65 W en esa edición"
+      ]
+    }
+  },
+  "DEMO-03-001": {
+    "resumen": "Estación Dell en torre para diseño, ingeniería y creación de contenido.",
+    "descripcion": "La Precision 3660 Tower está orientada a puestos de trabajo que requieren una gráfica dedicada o ampliación posterior. La familia admite combinaciones de almacenamiento interno y tarjetas de expansión para adaptar el equipo a distintas aplicaciones.",
+    "fuente": "https://www.dell.com/en-us/shop/desktop-computers/precision-3660-tower/spd/precision-3660-workstation",
+    "grupos": {
+      "Rendimiento": [
+        "Procesador: Intel Core, según variante",
+        "Memoria RAM: DDR5 con opciones ECC y no ECC según procesador y configuración",
+        "Gráfica: Opciones integradas o dedicadas según configuración"
+      ],
+      "Formato y expansión": [
+        "* Formato: Torre de estación de trabajo",
+        "Almacenamiento: Opciones SSD y unidades SATA según configuración",
+        "Ampliación: Ranuras PCIe para tarjetas compatibles"
+      ]
+    }
+  },
+  "DEMO-03-002": {
+    "resumen": "Estación de trabajo Dell para CAD, edición y producción gráfica.",
+    "descripcion": "La Precision 3680 Tower ofrece una plataforma para puestos profesionales que usan aplicaciones de diseño, modelado o gráficos. La elección de procesador, memoria y gráfica determina qué cargas puede asumir cada configuración.",
+    "fuente": "https://www.dell.com/support/kbdoc/en-mu/000223227/dell-precision-3680-tower-workstation-system-guide",
+    "grupos": {
+      "Rendimiento": [
+        "Procesador: Opciones Intel Core de 14.ª generación",
+        "Memoria RAM: DDR5, según variante",
+        "Gráfica: Opciones de gráfica profesional, según variante"
+      ],
+      "Formato y expansión": [
+        "* Formato: Torre de estación de trabajo",
+        "Almacenamiento: Opciones SSD M.2 y unidades SATA",
+        "Ampliación: PCIe, según configuración"
+      ]
+    }
+  },
+  "DEMO-03-003": {
+    "resumen": "Estación Dell de alto rendimiento ampliable para simulación y renderizado.",
+    "descripcion": "La Precision 7960 Tower es una estación de trabajo concebida para cargas como renderizado, simulación y análisis de datos. Su plataforma Xeon W y sus opciones de memoria ECC permiten configurar el equipo en función del software que se vaya a usar.",
+    "fuente": "https://www.dell.com/en-us/shop/dell-desktop-computers/spd/precision7960tower",
+    "grupos": {
+      "Rendimiento": [
+        "Procesador: Intel Xeon W, según configuración",
+        "Memoria RAM: DDR5 RDIMM ECC, capacidad según configuración",
+        "Gráfica: Opciones de tarjetas profesionales según variante"
+      ],
+      "Formato y expansión": [
+        "* Formato: Torre de estación de trabajo",
+        "Almacenamiento: Opciones SSD NVMe, según configuración",
+        "Ampliación: Ranuras PCIe para tarjetas compatibles"
+      ]
+    }
+  },
+  "DEMO-04-001": {
+    "resumen": "Mini PC compacto para señalización, terminales y ofimática básica.",
+    "descripcion": "El ExpertCenter PN42 está pensado para puestos con poco espacio, terminales y pantallas informativas. ASUS ofrece versiones preconfiguradas y versiones barebone, por lo que conviene confirmar qué piezas se entregan con la referencia concreta.",
+    "fuente": "https://www.asus.com/displays-desktops/mini-pcs/expertcenter/asus-expertcenter-pn42/techspec/",
+    "grupos": {
+      "Formato y conectividad": [
+        "* Formato: Mini PC",
+        "Gráfica: Intel UHD integrada"
+      ],
+      "Rendimiento y ampliación": [
+        "Procesador: Opciones Intel N100, N200 o Celeron N4500",
+        "Memoria RAM: DDR4 SO-DIMM, hasta 16 GB según variante",
+        "Almacenamiento: Compatible con SSD M.2 NVMe"
+      ]
+    }
+  },
+  "DEMO-04-002": {
+    "resumen": "Mini PC con plataforma Intel Core para escritorios y espacios reducidos.",
+    "descripcion": "El ExpertCenter PN64 ocupa poco espacio en el escritorio y resulta adecuado para puestos con aplicaciones de productividad y monitores externos. ASUS ofrece configuraciones con distinta memoria y almacenamiento, además de variantes barebone.",
+    "fuente": "https://www.asus.com/uk/displays-desktops/mini-pcs/pn-series/asus-expertcenter-pn64/techspec/",
+    "grupos": {
+      "Formato y conectividad": [
+        "* Formato: Mini PC",
+        "Conexión de red: Ethernet de 2,5 Gb/s en las configuraciones documentadas"
+      ],
+      "Rendimiento y ampliación": [
+        "Procesador: Intel Core, según variante",
+        "Memoria RAM: DDR5 SO-DIMM, capacidad según generación",
+        "Almacenamiento: Ranura M.2 para SSD NVMe PCIe 4.0"
+      ]
+    }
+  },
+  "DEMO-04-003": {
+    "resumen": "Mini PC con plataforma Intel Core Ultra para productividad en espacios reducidos.",
+    "descripcion": "El ExpertCenter PN65 está orientado a puestos de trabajo compactos y permite elegir memoria y almacenamiento según la variante. Su formato encaja en escritorios compartidos, mostradores y otros espacios donde una torre ocuparía demasiado sitio.",
+    "fuente": "https://www.asus.com/ca-en/displays-desktops/mini-pcs/pn-series/asus-expertcenter-pn65/techspec/",
+    "grupos": {
+      "Formato y conectividad": [
+        "* Formato: Mini PC",
+        "Video: Salidas para pantallas externas, según configuración"
+      ],
+      "Rendimiento y ampliación": [
+        "Procesador: Intel Core Ultra, según variante",
+        "Memoria RAM: DDR5 SO-DIMM, capacidad según variante",
+        "Almacenamiento: Opciones SSD M.2 NVMe"
+      ]
+    }
+  },
+  "DEMO-05-001": {
+    "resumen": "PC todo en uno con pantalla Full HD de 23,8 pulgadas para el hogar o la oficina.",
+    "descripcion": "El ASUS M3402WFA integra ordenador y pantalla en el mismo equipo para reducir el espacio que ocupa el puesto de trabajo. Incluye una plataforma AMD con gráfica integrada, adecuada para documentos, navegación y videollamadas.",
+    "fuente": "https://www.asus.com/displays-desktops/all-in-one-pcs/asus-aio/asus-m3402wfa/techspec/",
+    "grupos": {
+      "Pantalla y formato": [
+        "* Pantalla: 23,8 pulgadas Full HD",
+        "Formato: Todo en uno, con opciones táctiles o no táctiles"
+      ],
+      "Rendimiento": [
+        "Procesador: AMD Ryzen 3 7320U o Ryzen 5 7520U, según variante",
+        "Gráfica: AMD Radeon integrada",
+        "Memoria RAM: LPDDR5 integrada, 8 o 16 GB según variante",
+        "Almacenamiento: Opciones SSD M.2 NVMe"
+      ],
+      "Conectividad": [
+        "Video: Entrada y salida HDMI según ficha de la familia",
+        "Red: Ethernet Gigabit y opciones Wi‑Fi según variante"
+      ]
+    }
+  },
+  "DEMO-05-002": {
+    "resumen": "PC todo en uno con pantalla Full HD de 27 pulgadas para trabajar con varias ventanas.",
+    "descripcion": "El ASUS M3702WFA integra la plataforma AMD en la pantalla, de modo que el escritorio puede prescindir de una torre independiente. Su panel de 27 pulgadas ofrece una superficie amplia para documentos, navegación y videollamadas.",
+    "fuente": "https://dlcdnets.asus.com/pub/ASUS/All-In-One/M3402WFA/041F_TR25262_M3402_M3702_F3402_F3702WF_V3_A.pdf?model=M3402WFA#page=68",
+    "grupos": {
+      "Pantalla y formato": [
+        "* Pantalla: 27 pulgadas Full HD",
+        "Formato: Todo en uno, con opciones táctiles o no táctiles"
+      ],
+      "Rendimiento": [
+        "Procesador: AMD Ryzen 3 7320U o Ryzen 5 7520U, según variante",
+        "Gráfica: AMD Radeon integrada",
+        "Memoria RAM: LPDDR5, capacidad según variante",
+        "Almacenamiento: Opciones SSD M.2 PCIe"
+      ],
+      "Conectividad": [
+        "Video: Entrada y salida HDMI según manual",
+        "Red: Ethernet RJ-45 y opciones Wi‑Fi según variante"
+      ]
+    }
+  },
+  "DEMO-05-003": {
+    "resumen": "PC profesional todo en uno con pantalla de 23,8 pulgadas.",
+    "descripcion": "El ExpertCenter E5 AiO 24 E5402 está orientado a recepción, atención al público y puestos de oficina. Integra el ordenador en la pantalla y ofrece variantes de panel y conectividad para distintos despliegues.",
+    "fuente": "https://www.asus.com/es/displays-desktops/all-in-one-pcs/expertcenter-aio/expertcenter-e5-aio-24-e5402/techspec/",
+    "grupos": {
+      "Pantalla y formato": [
+        "* Pantalla: 23,8 pulgadas Full HD",
+        "Formato: Todo en uno, con opciones de panel táctil"
+      ],
+      "Rendimiento": [
+        "Procesador: Intel Core, según variante",
+        "Memoria RAM: DDR4, capacidad según variante",
+        "Almacenamiento: Opciones SSD, capacidad según variante"
+      ],
+      "Conectividad": [
+        "Puertos de la familia: USB-A, USB-C, salida HDMI y red RJ-45, según variante"
+      ]
+    }
+  },
+  "DEMO-06-001": {
+    "resumen": "Servidor en torre para pequeñas oficinas y aplicaciones empresariales básicas.",
+    "descripcion": "El PowerEdge T150 está orientado a tareas como compartir archivos o centralizar aplicaciones internas. La memoria ECC y las opciones de almacenamiento del modelo permiten adaptar la configuración al volumen de datos y a las necesidades de la oficina.",
+    "fuente": "https://i.dell.com/sites/csdocuments/Product_Docs/en/dell-emc-poweredge-t150-spec-sheet.pdf#page=2",
+    "grupos": {
+      "Plataforma": [
+        "* Formato: Servidor en torre",
+        "Procesador: Un Intel Xeon E-2300 o Intel Pentium, según variante",
+        "Memoria RAM: Cuatro ranuras DDR4 ECC UDIMM, hasta 128 GB de plataforma"
+      ],
+      "Almacenamiento y gestión": [
+        "Bahías: Hasta cuatro unidades de 3,5 pulgadas cableadas, según configuración",
+        "Gestión: Dell iDRAC9, funciones según licencia"
+      ]
+    }
+  },
+  "DEMO-06-002": {
+    "resumen": "Servidor en torre para oficina con opciones de discos intercambiables.",
+    "descripcion": "El PowerEdge T350 está orientado a servicios internos, archivos y aplicaciones de pequeñas empresas. Sus opciones de almacenamiento permiten elegir una configuración acorde con los requisitos de capacidad y mantenimiento.",
+    "fuente": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-t350-spec-sheet.pdf#page=2",
+    "grupos": {
+      "Plataforma": [
+        "* Formato: Servidor en torre",
+        "Procesador: Un Intel Xeon E-2300 o Intel Pentium, según variante",
+        "Memoria RAM: Cuatro ranuras DDR4 ECC UDIMM, hasta 128 GB de plataforma"
+      ],
+      "Almacenamiento y gestión": [
+        "Bahías: Hasta ocho unidades de 3,5 pulgadas de intercambio en caliente, según configuración",
+        "Gestión: Dell iDRAC9, funciones según licencia"
+      ]
+    }
+  },
+  "DEMO-06-003": {
+    "resumen": "Servidor en torre con plataforma de dos sockets y opciones de ampliación.",
+    "descripcion": "El PowerEdge T550 está orientado a virtualización, bases de datos y otras cargas de trabajo que pueden requerir más memoria o unidades. El chasis admite configuraciones con uno o dos procesadores y opciones de almacenamiento según el despliegue.",
+    "fuente": "https://i.dell.com/sites/csdocuments/product_docs/en/dell-emc-poweredge-t550-spec-sheet.pdf#page=2",
+    "grupos": {
+      "Plataforma": [
+        "* Formato: Servidor en torre de dos sockets",
+        "Procesador: Hasta dos Intel Xeon Scalable de 3.ª generación",
+        "Memoria RAM: DDR4, hasta 16 ranuras DIMM"
+      ],
+      "Almacenamiento y gestión": [
+        "Bahías: Configuraciones con hasta 24 unidades de 2,5 pulgadas según chasis",
+        "Gestión: Dell iDRAC9, funciones según licencia"
+      ]
+    }
+  },
+  "GAM-BAJO-01": {
+    "resumen": "Torre negra compacta para jugar a 1080p y realizar tareas diarias.",
+    "descripcion": "El BitUno Gamer Esencial Negro combina un Core i5 con una RTX 3060 de 12 GB en un chasis micro‑ATX. El SSD NVMe de 1 TB deja espacio para instalar el sistema, aplicaciones y varios juegos en la misma unidad.",
+    "grupos": {
+      "Rendimiento": [
+        "* Procesador: Intel Core i5-12400F",
+        "* Gráfica: NVIDIA GeForce RTX 3060 · 12 GB",
+        "* Memoria RAM: 16 GB DDR4",
+        "* Almacenamiento: SSD NVMe de 1 TB"
+      ],
+      "Caja y alimentación": [
+        "Caja: Torre micro-ATX negra",
+        "Placa base: Plataforma B760M DDR4",
+        "Fuente de alimentación: 550 W"
+      ],
+      "Qué incluye": [
+        "Equipo: PC de sobremesa montado",
+        "Sistema operativo: Sin sistema operativo ni licencia incluida",
+        "Periféricos: Se adquieren por separado"
+      ]
+    }
+  },
+  "GAM-BAJO-02": {
+    "resumen": "Torre blanca compacta con gráfica Radeon, orientada a juegos en 1080p.",
+    "descripcion": "El BitUno Gamer Esencial Blanco está pensado para jugar en Full HD en un escritorio con espacio limitado. Su configuración combina el Ryzen 5 5600 con una Radeon RX 7600, 16 GB de RAM y un SSD NVMe de 1 TB.",
+    "grupos": {
+      "Rendimiento": [
+        "* Procesador: AMD Ryzen 5 5600",
+        "* Gráfica: AMD Radeon RX 7600 · 8 GB",
+        "* Memoria RAM: 16 GB DDR4",
+        "* Almacenamiento: SSD NVMe de 1 TB"
+      ],
+      "Caja y alimentación": [
+        "Caja: Torre micro-ATX blanca",
+        "Placa base: Plataforma B550M",
+        "Fuente de alimentación: 550 W"
+      ],
+      "Qué incluye": [
+        "Equipo: PC de sobremesa montado",
+        "Sistema operativo: Sin sistema operativo ni licencia incluida",
+        "Periféricos: Se adquieren por separado"
+      ]
+    }
+  },
+  "GAM-MEDIO-01": {
+    "resumen": "Semitorre negra con gráfica RTX y 32 GB DDR5 para jugar a 1080p y hacer multitarea.",
+    "descripcion": "El BitUno Gamer Rendimiento Negro combina un Core i5-14400F y una RTX 5060 en una semitorre ATX. Los 32 GB DDR5 permiten combinar el juego con aplicaciones en segundo plano, y el SSD de 1 TB concentra el almacenamiento en una unidad rápida.",
+    "grupos": {
+      "Rendimiento": [
+        "* Procesador: Intel Core i5-14400F",
+        "* Gráfica: NVIDIA GeForce RTX 5060 · 8 GB",
+        "* Memoria RAM: 32 GB DDR5",
+        "* Almacenamiento: SSD NVMe de 1 TB"
+      ],
+      "Caja y alimentación": [
+        "Caja: Semitorre ATX negra",
+        "Placa base: Plataforma B760",
+        "Fuente de alimentación: 650 W"
+      ],
+      "Qué incluye": [
+        "Equipo: PC de sobremesa montado",
+        "Sistema operativo: Sin sistema operativo ni licencia incluida",
+        "Periféricos: Se adquieren por separado"
+      ]
+    }
+  },
+  "GAM-MEDIO-02": {
+    "resumen": "Semitorre blanca orientada a juegos en 1440p, con gráfica de 16 GB y SSD de 2 TB.",
+    "descripcion": "El BitUno Gamer Rendimiento Blanco combina un Ryzen 5 7600 y una GeForce RTX 5060 Ti de 16 GB. El SSD NVMe de 2 TB ofrece espacio para guardar juegos y proyectos, y los 32 GB DDR5 dan margen para alternar entre el juego y otras aplicaciones.",
+    "grupos": {
+      "Rendimiento": [
+        "* Procesador: AMD Ryzen 5 7600",
+        "* Gráfica: NVIDIA GeForce RTX 5060 Ti · 16 GB",
+        "* Memoria RAM: 32 GB DDR5",
+        "* Almacenamiento: SSD NVMe de 2 TB"
+      ],
+      "Caja y alimentación": [
+        "Caja: Semitorre ATX blanca",
+        "Placa base: Plataforma B650",
+        "Fuente de alimentación: 650 W"
+      ],
+      "Qué incluye": [
+        "Equipo: PC de sobremesa montado",
+        "Sistema operativo: Sin sistema operativo ni licencia incluida",
+        "Periféricos: Se adquieren por separado"
+      ]
+    }
+  },
+  "GAM-ALTO-01": {
+    "resumen": "Torre panorámica negra para juegos en 1440p y 4K, con refrigeración líquida.",
+    "descripcion": "El BitUno Gamer Élite Negro une un Ryzen 7 9800X3D con una RTX 5070 Ti de 16 GB. Está orientado a jugadores que quieren una torre ATX para un monitor de alta resolución y espacio para una biblioteca de juegos en el SSD de 2 TB.",
+    "grupos": {
+      "Rendimiento": [
+        "* Procesador: AMD Ryzen 7 9800X3D",
+        "* Gráfica: NVIDIA GeForce RTX 5070 Ti · 16 GB",
+        "* Memoria RAM: 32 GB DDR5",
+        "* Almacenamiento: SSD NVMe de 2 TB"
+      ],
+      "Caja y alimentación": [
+        "Caja: Torre ATX panorámica negra",
+        "Placa base: Plataforma B850",
+        "Fuente de alimentación: 850 W",
+        "Refrigeración: Líquida"
+      ],
+      "Qué incluye": [
+        "Equipo: PC de sobremesa montado",
+        "Sistema operativo: Sin sistema operativo ni licencia incluida",
+        "Periféricos: Se adquieren por separado"
+      ]
+    }
+  },
+  "GAM-ALTO-02": {
+    "resumen": "Torre panorámica blanca orientada a 4K, con RTX 5080 y 64 GB DDR5.",
+    "descripcion": "El BitUno Gamer Élite Blanco combina una RTX 5080 de 16 GB con el Ryzen 7 9800X3D. Sus 64 GB de RAM aportan margen para alternar juegos y proyectos exigentes, y el chasis ATX incorpora refrigeración líquida.",
+    "grupos": {
+      "Rendimiento": [
+        "* Procesador: AMD Ryzen 7 9800X3D",
+        "* Gráfica: NVIDIA GeForce RTX 5080 · 16 GB",
+        "* Memoria RAM: 64 GB DDR5",
+        "* Almacenamiento: SSD NVMe de 2 TB"
+      ],
+      "Caja y alimentación": [
+        "Caja: Torre ATX panorámica blanca",
+        "Placa base: Plataforma B850",
+        "Fuente de alimentación: 1000 W",
+        "Refrigeración: Líquida"
+      ],
+      "Qué incluye": [
+        "Equipo: PC de sobremesa montado",
+        "Sistema operativo: Sin sistema operativo ni licencia incluida",
+        "Periféricos: Se adquieren por separado"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+:root {
+  /* Identidad del logotipo Bituno */
+  --color-tinta: #08151e;
+  --color-tinta-profunda: #06121a;
+  --color-acento: #006f63;
+  --color-acento-interaccion: #00564d;
+  --color-acento-claro: #a9e3d7;
+  --color-borde-acento: #91c3b9;
+  --color-ambar: #fdb44b;
+  --color-ambar-interaccion: #e8a038;
+
+  /* Neutros básicos */
+  --color-blanco: #ffffff;
+  --color-fondo: #f4f7f6;
+  --color-superficie: #ffffff;
+  --color-superficie-alterna: #e8f4f0;
+  --color-borde: #d7e2df;
+  --color-borde-fuerte: #aebfba;
+
+  /* Texto */
+  --color-texto: var(--color-tinta);
+  --color-texto-tenue: #4b5c5b;
+  --color-texto-claro: #566666;
+
+  /* Estados */
+  --color-exito: #166534;
+  --color-exito-fondo: #dcfce7;
+  --color-peligro: #b91c1c;
+  --color-peligro-fondo: #fee2e2;
+
+  /* Radios y ancho del contenedor */
+  --radio-pequeno: 6px;
+  --radio-mediano: 10px;
+  --contenedor-maximo: 1240px;
+}
